@@ -1,19 +1,13 @@
 
 <h1 align="center">Hi 👋, I'm Shivam Goyal</h1>
 
-<h3 align="center">A passionate Software Tester Engineer from India</h3>
+<h3 align="center">A passionate SDET/QA from India</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=shiv452&label=Profile%20views&color=0e75b6&style=flat" alt="shiv452" /> </p>
 
-- 🌱 I’m currently learning **Python**
-
 - 👨‍💻 All of my projects are available at [https://shiv452.github.io/portfoliowebsite/](https://shiv452.github.io/Portfolio/)
 
-- 📝 I regularly write articles on [https://www.blogger.com/blog/posts/5024565020563309324?tab=rj](https://www.blogger.com/blog/posts/5024565020563309324?tab=rj)
-
 - 📫 How to reach me **shivamgoyal452@gmail.com**
-
-- ⚡ Fun fact **Bike Riding**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
